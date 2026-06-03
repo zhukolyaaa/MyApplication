@@ -1,0 +1,15 @@
+<resources>
+
+    <style name="CircleButton">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="SquareButton">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TriangleButton">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+</resources>

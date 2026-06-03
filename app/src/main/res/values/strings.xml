@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Area Calculator</string>
+
+    <string name="calc">Калькулятор площі фігур</string>
+    <string name="circle">Коло</string>
+    <string name="square">Квадрат</string>
+    <string name="triangle">Трикутник</string>
+
+    <string name="calculate">Обчислити</string>
+
+    <string name="radius">Радіус</string>
+    <string name="side">Сторона</string>
+
+    <string name="base">Основа</string>
+    <string name="height">Висота</string>
+</resources>

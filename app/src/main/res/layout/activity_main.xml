@@ -1,0 +1,58 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="64dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/calc"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnCircle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/circle"
+            android:backgroundTint="#dc6eaa"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnSquare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/square"
+            android:backgroundTint="#ec7494"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnTriangle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/triangle"
+            android:backgroundTint="#e97ac6"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/padding">
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="64dp"/>
+    <EditText
+        android:id="@+id/etSide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/side"
+        android:inputType="numberDecimal"/>
+
+    <Button
+        android:id="@+id/btnCalculate"
+        style="@style/SquareButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/calculate"
+        android:backgroundTint="#f01372"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/text_size"/>
+</LinearLayout>
